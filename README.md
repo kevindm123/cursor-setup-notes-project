@@ -21,4 +21,5 @@
 - After that, I had to explore Cursor to find where to add the extensions. I watched a video and also used ChatGPT for guidance while navigating the app.
 - I then connected GitHub on my device, created a public repository, and cloned the repository into Cursor.
 - I had some difficulty cloning and opening the repository at first, but after retrying I was able to access it successfully.
+- After that I went to the GitHub App and I Published it
 - After that, I created the `README.md` file, saved my work, and published it to GitHub.
